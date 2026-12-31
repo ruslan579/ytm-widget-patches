@@ -1,5 +1,1049 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "0.0.0",
-  "patches": []
+  "version": "1.0.0-dev.1",
+  "patches": [
+    {
+      "name": "Allow screenshots",
+      "description": "Allows screenshots and screen recordings of the Neo+ prices.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Calculate selected text",
+      "description": "Adds \"Calculate\" to the menu that other apps show for selected text.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Clean sharing",
+      "description": "Shares only the calculation, without an advertisement, a tracking link or being asked for a tip.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Clear history button",
+      "description": "Adds a button that clears the history.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Closable popups",
+      "description": "Allows closing every popup with the back button, or by tapping outside of it.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Copy from history",
+      "description": "Adds an option to hold a result in the history to copy it together with the calculation.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Custom branding",
+      "description": "Changes the name and the icon of the app.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "appName",
+          "title": "App name",
+          "description": "The name that is shown below the icon.",
+          "required": true,
+          "type": "kotlin.String",
+          "default": "Calculator",
+          "values": null
+        },
+        {
+          "key": "customIcon",
+          "title": "Custom icon",
+          "description": "The icon to use instead of the one of this patch. Android cuts off the outer part of the image, so keep everything important in the middle and the background transparent.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Disable analytics",
+      "description": "Disables analytics events and the privacy popup that is shown when the app is opened.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable popups",
+      "description": "Disables the rating, permission, streak, update, bet, outlet and ownership popups, and stops the app from changing notification settings back.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Display gestures",
+      "description": "Adds an option to swipe the display to delete the last digit, and to hold it to copy the number.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Extend history",
+      "description": "Changes how many results the history keeps. The app keeps 20.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "historyLimit",
+          "title": "History limit",
+          "description": "The number of results to keep.",
+          "required": true,
+          "type": "kotlin.Int",
+          "default": 500,
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Fix AI answers",
+      "description": "The AI gives the correct answer instead of a wrong one.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide ads",
+      "description": "Adds an option to hide banners, fullscreen ads, ads in the history and the Neo+ sale.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "History time",
+      "description": "Adds an option to show the time of each result in the history.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Keyboard support",
+      "description": "Adds an option to use the calculator with a physical keyboard.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Live result",
+      "description": "Adds an option to show the result while typing.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Lyrics widget",
+      "description": "Adds a home screen widget.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.google.android.apps.youtube.music",
+          "name": "YouTube Music",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "9.40.51",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "More converter units",
+      "description": "Adds centimeters, millimeters, yards, nautical miles, metric tons and stones to the converter.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "More currencies",
+      "description": "Adds more currencies to the converter, and keeps the exchange rates up to date with rates from frankfurter.dev.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Pause history",
+      "description": "Adds an option to stop saving calculations to the history.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove calculator restrictions",
+      "description": "Allows the answer 7, removes the delay of the 8 key, and allows calculating without a connection.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove conversion fees",
+      "description": "Removes the fee for converting currencies, and the fee for the fee.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove trial banner",
+      "description": "Removes the trial banner of the display, and shows the app as the full version in the settings.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove unneeded permissions",
+      "description": "Removes the location, contacts, microphone and advertising ID permissions.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Skip splash screen",
+      "description": "Opens the calculator without waiting on the splash screen.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Theme",
+      "description": "Changes the default theme, the background of the dark theme and the accent color.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "defaultTheme",
+          "title": "Default theme",
+          "description": "The theme that is used until another one is selected in the settings.",
+          "required": true,
+          "type": "kotlin.String",
+          "default": "dark",
+          "values": {
+            "Slate": "slate",
+            "Dark": "dark",
+            "Pink": "pink",
+            "Backlit": "backlit"
+          }
+        },
+        {
+          "key": "darkBackground",
+          "title": "Dark theme background",
+          "description": "Can be a hex color (#RRGGBB) or a color resource reference.",
+          "required": true,
+          "type": "kotlin.String",
+          "default": "#000000",
+          "values": {
+            "Black": "#000000",
+            "Original": "#1F2125",
+            "Material You": "@android:color/system_neutral1_900"
+          }
+        },
+        {
+          "key": "accentColor",
+          "title": "Accent color",
+          "description": "The color of the delete and clear keys and of buttons, in the slate and dark themes. Can be a hex color (#RRGGBB) or a color resource reference.",
+          "required": true,
+          "type": "kotlin.String",
+          "default": "#EE8138",
+          "values": {
+            "Original": "#EE8138",
+            "Blue": "#8AB4F8",
+            "Green": "#81C995",
+            "Material You": "@android:color/system_accent1_300"
+          }
+        },
+        {
+          "key": "hideUnlitSegments",
+          "title": "Hide unlit segments",
+          "description": "Hides the segments of the display that are off.",
+          "required": true,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Unlock Neo+",
+      "description": "Unlocks the percent key, all themes and all vibration strengths.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.morphe.neocalculator",
+          "name": "Neo calculator",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#33465F",
+          "signatures": [
+            "27dc5c7e29e4204c27f61c12aeb32ba28a86143cacfb4d8da055bca4add69e0d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    }
+  ]
 }
