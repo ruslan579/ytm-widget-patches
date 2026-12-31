@@ -3,9 +3,8 @@ package app.ytm
 import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.patch
+import app.morphe.patcher.patch.resourceFile
 import app.morphe.patcher.patch.resourceXml
-import app.morphe.util.ResourceGroup
-import app.morphe.util.copyResources
 
 private val YTM = Compatibility(
     name = "YouTube Music",
@@ -21,8 +20,12 @@ val lyricsWidgetPatch = patch(
     compatibleWith(YTM)
 
     execute {
-        copyResources("ytm", ResourceGroup("layout", "ytw_widget.xml"))
-        copyResources("ytm", ResourceGroup("xml", "ytw_widget_info.xml"))
+        listOf("layout/ytw_widget.xml", "xml/ytw_widget_info.xml").forEach { path ->
+            val target = resourceFile("res/$path", copy = false)
+            target.parentFile.mkdirs()
+            val source = object {}.javaClass.classLoader.getResourceAsStream("ytm/$path")!!
+            source.use { target.writeBytes(it.readBytes()) }
+        }
 
         resourceXml("AndroidManifest.xml").use { manifest ->
             manifest.elements("application").first().appendChild("receiver") {
